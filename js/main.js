@@ -1,154 +1,213 @@
-/* Zentora Trading — site interactions */
+/* Zentora — homepage interactions */
 (function () {
   "use strict";
 
-  /* ======================================================
-     CONTACT DETAILS — fill these in when you have them.
-     Anything left empty is simply not shown.
-     The enquiry form appears once EMAIL or WHATSAPP is set:
-       - WHATSAPP set → form opens a WhatsApp chat
-       - otherwise EMAIL set → form opens the visitor's email app
-     ====================================================== */
-  const CONTACT = {
-    EMAIL: "ai@zentoratrading.com",
-    PHONE: "",       // e.g. "+60 12-345 6789"
-    WHATSAPP: ""     // digits only with country code, e.g. "60123456789"
-  };
+  const EMAIL = "ai@zentoratrading.com";
 
   /* ---------- Chinese translations (English lives in the HTML) ---------- */
   const zh = {
-    "nav.about": "关于我们",
-    "nav.products": "产品",
-    "nav.services": "服务",
-    "nav.why": "我们的优势",
+    "logo.sub": "平台",
+    "nav.platform": "平台",
+    "nav.features": "功能",
+    "nav.solutions": "适用对象",
+    "nav.plans": "方案",
+    "nav.trading": "贸易",
     "nav.contact": "联系我们",
-    "nav.cta": "联系我们",
+    "nav.demo": "在线演示",
+    "nav.cta": "申请开通",
 
-    "hero.tag": "家电与综合贸易 · 马六甲",
-    "hero.title": "可靠贸易，<br><span>交付到位。</span>",
-    "hero.sub": "Zentora Trading 为家庭、零售商和企业供应家电及日常用品——用心采购，价格公道。",
-    "hero.cta1": "查看产品",
-    "hero.cta2": "联系我们",
+    "hero.tag": "服务商专用 SaaS 平台",
+    "hero.title": "用<span>一个平台</span>，管理您的整个服务业务。",
+    "hero.sub": "Zentora 为家电经销商、维修服务中心与分销商提供一套云端系统，统一管理订单、库存、客户、报价、发票与售后服务——并直接连接 Zentora Trading 的供货。",
+    "hero.cta1": "申请开通",
+    "hero.cta2": "试用在线演示 →",
+    "hero.p1": "云端运行，无需安装",
+    "hero.p2": "电脑、平板、手机都能用",
+    "hero.p3": "每个服务商独立工作区",
 
-    "tk.1": "厨房电器",
-    "tk.2": "冷藏设备",
-    "tk.3": "洗衣设备",
-    "tk.4": "小家电",
-    "tk.5": "冷气",
-    "tk.6": "综合商品",
-    "tk.7": "批发",
-    "tk.8": "进口与代寻",
+    "mock.k1": "订单",
+    "mock.k2": "待处理工单",
+    "mock.k3": "低库存",
+    "mock.today": "今天",
+    "mock.reorder": "需补货",
+    "mock.note": "示意图 · 示例数据",
+    "st.new": "新订单",
+    "st.scheduled": "已排期",
+    "st.delivered": "已送达",
 
-    "about.eyebrow": "关于 Zentora",
-    "about.title": "值得信赖的贸易伙伴",
-    "about.p1": "Zentora Trading 是一家位于马六甲 Kuala Sungai Baru 的马来西亚贸易公司，专注于家电及相关产品，服务个人客户与企业。",
-    "about.p2": "我们的做法很简单：了解您的需求，采购合适的产品，清楚报价，并跟进每一张订单。",
-    "about.f1l": "所在地",
-    "about.f1v": "马来西亚马六甲",
-    "about.f2l": "业务重点",
-    "about.f2v": "家电与综合商品",
-    "about.f3l": "服务对象",
-    "about.f3v": "家庭、零售商与企业",
+    "mod.orders": "订单管理",
+    "mod.inventory": "库存管理",
+    "mod.customers": "客户管理",
+    "mod.quotes": "报价与发票",
+    "mod.tickets": "售后工单",
+    "mod.tech": "技师排班",
+    "mod.purchasing": "采购补货",
+    "mod.reports": "数据报表",
 
-    "prod.eyebrow": "贸易产品",
-    "prod.title": "产品范围",
-    "prod.lead": "精选家用与商用电器及商品。如需特定型号或数量，欢迎咨询。",
-    "prod.1t": "厨房电器",
-    "prod.1d": "炉灶、抽油烟机、烤箱、微波炉和洗碗机。",
-    "prod.2t": "冷藏设备",
-    "prod.2d": "适用于家庭和商店的冰箱、冷冻柜和展示冷柜。",
-    "prod.3t": "洗衣设备",
-    "prod.3d": "洗衣机、烘干机及洗烘一体机。",
-    "prod.4t": "小家电",
-    "prod.4d": "烤箱、电饭锅、空气炸锅、电热水壶、风扇等。",
-    "prod.5t": "冷气",
-    "prod.5d": "冷气机、空气净化器及降温产品。",
-    "prod.6t": "综合商品",
-    "prod.6d": "家居用品及其他可按需供应的贸易产品。",
+    "pf.eyebrow": "平台介绍",
+    "pf.title": "一个系统，覆盖销售、服务与供应",
+    "pf.lead": "告别 Excel 表格、聊天群组和纸本工单。Zentora 把服务商每天的所有工作连接在同一个地方。",
+    "pf.1t": "销售",
+    "pf.1d": "制作报价单，一键转成订单和发票，每位客户的往来记录都在同一份档案里。",
+    "pf.2t": "服务",
+    "pf.2d": "登记安装与维修工作，分派技师，从预约到完工全程追踪每张工单。",
+    "pf.3t": "供应",
+    "pf.3d": "查看各地点库存，接收低库存提醒，几下点击就能向 Zentora Trading 补货。",
+    "pf.warranty": "保修记录",
+    "pf.alerts": "低库存提醒",
 
-    "svc.eyebrow": "我们的服务",
-    "svc.title": "我们可以这样与您合作",
-    "svc.1t": "批发分销",
-    "svc.1d": "为零售商、经销商和转售商提供批发价格与稳定供货。",
-    "svc.2t": "零售供应",
-    "svc.2d": "为屋主和租户提供单件或整套家电。",
-    "svc.3t": "进口与代寻",
-    "svc.3d": "需要特定产品或规格？我们帮您寻找货源。",
-    "svc.4t": "批量与企业订单",
-    "svc.4d": "为办公室、酒店、发展商及其他项目统筹供应。",
+    "ft2.eyebrow": "功能",
+    "ft2.title": "服务商需要的，一应俱全",
+    "ft2.lead": "点选模块了解它的功能——或打开在线演示亲自试用。",
+    "f.try": "在演示中试用 →",
+    "f.ask": "预约功能讲解 →",
+    "f.orders.t": "从询价到送货的订单管理",
+    "f.orders.d": "几秒内记录销售，追踪每张订单状态，库存自动同步。",
+    "f.orders.1": "可从报价单或直接新建订单",
+    "f.orders.2": "状态流程：新订单 → 处理中 → 已送达",
+    "f.orders.3": "销售时自动扣减库存",
+    "f.inventory.t": "库存状况，随时掌握",
+    "f.inventory.d": "追踪每个型号、序列号与存放地点，缺货前就会提醒。",
+    "f.inventory.1": "按产品、品牌与地点查看库存",
+    "f.inventory.2": "设定补货点，低库存自动提醒",
+    "f.inventory.3": "完整的入库与出库记录",
+    "f.customers.t": "每位客户，一份完整档案",
+    "f.customers.d": "联系方式、购买记录、已安装家电与维修历史集中在一起。",
+    "f.customers.1": "家庭客户与企业客户",
+    "f.customers.2": "完整的订单与服务记录",
+    "f.customers.3": "已安装家电与保修日期",
+    "f.quotes.t": "专业的报价单与发票",
+    "f.quotes.d": "几分钟内发出带公司品牌的文件，客户确认后直接转成订单。",
+    "f.quotes.1": "报价 → 订单 → 发票，一气呵成",
+    "f.quotes.2": "每份文件都有您的公司标志与资料",
+    "f.quotes.3": "追踪已付与未付发票",
+    "f.tickets.t": "售后服务，井井有条",
+    "f.tickets.d": "安装、维修与保养工作在清晰的看板上流转，不再遗漏。",
+    "f.tickets.1": "待处理 → 已排期 → 进行中 → 已完成",
+    "f.tickets.2": "关联客户与具体家电",
+    "f.tickets.3": "每次上门的备注与工作内容都有记录",
+    "f.tech.t": "合适的技师，合适的时间",
+    "f.tech.d": "分派工作、查看每位技师的排班，避免重复预约。",
+    "f.tech.1": "把工单分派给技师",
+    "f.tech.2": "每位成员的每日排班",
+    "f.tech.3": "工作量一目了然",
+    "f.purchasing.t": "直接向 Zentora Trading 补货",
+    "f.purchasing.d": "Zentora 本身也是供应商，您可以在平台内直接补货。",
+    "f.purchasing.1": "向 Zentora Trading 或其他供应商下采购单",
+    "f.purchasing.2": "从低库存提醒一键生成采购单",
+    "f.purchasing.3": "收货后库存自动更新",
+    "f.reports.t": "清楚掌握业务表现",
+    "f.reports.d": "销售、库存与服务表现的实时仪表板。",
+    "f.reports.1": "按月份、产品与客户查看销售",
+    "f.reports.2": "待处理与已完成的服务工作",
+    "f.reports.3": "库存价值与滞销品",
 
-    "why.eyebrow": "为什么选择 Zentora",
-    "why.title": "简单直接的贸易，认真做好",
-    "why.1t": "用心采购",
-    "why.1d": "以品质和可靠性为标准挑选产品与供应商。",
-    "why.2t": "价格公道",
-    "why.2d": "单件价格有竞争力，批量订单更优惠。",
-    "why.3t": "报价清楚",
-    "why.3d": "分项报价，没有隐藏费用，费用一目了然。",
-    "why.4t": "回应迅速",
-    "why.4d": "从咨询到交货，快速回复、全程跟进。",
+    "so.eyebrow": "适用对象",
+    "so.title": "专为家电服务商打造",
+    "so.1t": "经销商与零售商",
+    "so.1d": "门店销售、库存控制与客户跟进。",
+    "so.2t": "安装与维修中心",
+    "so.2d": "工单、技师排班，以及每台家电的服务记录。",
+    "so.3t": "分销商与批发商",
+    "so.3d": "批量订单、多地点库存与经销商账户。",
+    "so.4t": "项目供应商与承包商",
+    "so.4d": "项目报价、按期送货与安装追踪。",
+
+    "how.eyebrow": "开始使用",
+    "how.title": "四个步骤即可上线",
+    "how.lead": "我们与您一起设置工作区，让团队顺利开始使用 Zentora，不影响日常运作。",
+    "how.1t": "申请开通",
+    "how.1d": "告诉我们您的业务、团队规模与门店地点。",
+    "how.2t": "设置工作区",
+    "how.2d": "我们为您建立专属工作区与用户账号。",
+    "how.3t": "导入资料",
+    "how.3d": "在我们协助下导入产品、库存与客户名单。",
+    "how.4t": "正式上线",
+    "how.4d": "团队开始在 Zentora 上工作，需要时随时有支持。",
+
+    "pl.eyebrow": "方案",
+    "pl.title": "适合每个成长阶段的方案",
+    "pl.lead": "所有方案都包含上线设置支持。欢迎联系我们，获取适合您团队的报价。",
+    "pl.price": "价格请联系我们",
+    "pl.cta": "咨询方案",
+    "pl.rec": "推荐",
+    "pl.1t": "入门版",
+    "pl.1f": "适合小型门店与新服务商",
+    "pl.2t": "商业版",
+    "pl.2f": "适合成长中的经销商与服务中心",
+    "pl.3t": "企业版",
+    "pl.3f": "适合分销商与多分店集团",
+    "pl.oneloc": "单一地点",
+    "pl.allstarter": "包含入门版全部功能",
+    "pl.allbusiness": "包含商业版全部功能",
+    "pl.multiloc": "多分店与多仓库",
+    "pl.roles": "进阶用户权限",
+    "pl.custom": "定制化设置与培训",
+    "pl.priority": "优先支持",
+
+    "tr.eyebrow": "由 Zentora Trading 支持",
+    "tr.title": "软件与货源，来自同一个伙伴",
+    "tr.lead": "Zentora Trading 是一家位于马六甲 Kuala Sungai Baru 的家电与综合贸易公司。平台用户可以直接向我们进货——也可以单纯把我们当作贸易伙伴采购。",
+    "tr.c1": "厨房电器",
+    "tr.c2": "冷藏设备",
+    "tr.c3": "洗衣设备",
+    "tr.c4": "小家电",
+    "tr.c5": "冷气",
+    "tr.c6": "综合商品",
+    "tr.cta": "贸易咨询 →",
+
+    "fq.eyebrow": "常见问题",
+    "fq.title": "常见问题",
+    "fq.1q": "需要安装任何软件吗？",
+    "fq.1a": "不需要。Zentora 在网页浏览器中运行，电脑、平板和手机都能使用，团队登录即可。",
+    "fq.2q": "我的资料会和其他服务商分开吗？",
+    "fq.2a": "会。每个服务商都有专属工作区，用户只能看到自己所属的工作区。",
+    "fq.3q": "每位员工可以有自己的账号吗？",
+    "fq.3a": "可以。您可以为销售、技师与经理分别建立账号，并给予各自需要的权限。",
+    "fq.4q": "可以帮我们转移现有资料吗？",
+    "fq.4a": "可以。在设置阶段，我们会协助您导入产品、库存与客户名单。",
+    "fq.5q": "开通前可以先试用吗？",
+    "fq.5a": "可以先在本网站打开在线演示，用示例数据体验，再申请开通您自己的工作区。",
 
     "ct.eyebrow": "联系我们",
-    "ct.title": "与 Zentora 联系",
-    "ct.lead": "欢迎到马六甲拜访我们，或咨询产品、价格及批量订单。",
-    "ct.address": "地址",
+    "ct.title": "申请开通或预约功能讲解",
+    "ct.lead": "告诉我们您的业务情况，我们会回复开通工作区的后续步骤。",
     "ct.email": "邮箱",
-    "ct.phone": "电话",
-    "ct.whatsapp": "WhatsApp",
+    "ct.address": "地址",
 
-    "form.title": "发送咨询",
+    "form.title": "介绍一下您的业务",
     "form.name": "姓名",
     "form.phone": "电话",
-    "form.type": "我是",
-    "form.t1": "个人 / 屋主",
-    "form.t2": "零售商 / 经销商",
-    "form.t3": "企业 / 项目",
-    "form.cat": "产品",
-    "form.c6": "综合商品 / 其他",
-    "form.msg": "详情（型号、数量、时间）",
-    "form.submit": "发送咨询",
+    "form.company": "公司名称",
+    "form.need": "我想要",
+    "form.n1": "申请开通平台",
+    "form.n2": "预约演示讲解",
+    "form.n3": "咨询价格",
+    "form.n4": "贸易 / 产品咨询",
+    "form.plan": "感兴趣的方案",
+    "form.p0": "还不确定",
+    "form.type": "业务类型",
+    "form.other": "其他",
+    "form.team": "团队人数",
+    "form.msg": "还有什么需要我们了解的？",
+    "form.submit": "发送申请",
+    "form.note": "点击后将打开您的邮件程序，并自动填好内容。",
     "form.err": "请填写姓名和电话。",
-    "form.okMail": "已打开您的邮件程序，发送邮件即可完成咨询。",
-    "form.okWa": "已打开 WhatsApp，发送消息即可完成咨询。",
+    "form.ok": "已打开您的邮件程序，发送邮件即可完成申请。",
 
-    "ft.tag": "家电与综合贸易 · 马来西亚马六甲",
-    "ft.explore": "浏览",
-    "ft.visit": "欢迎到访",
-    "ft.rights": "版权所有。",
-    "ft.top": "回到顶部 ↑"
+    "ftr.tag": "专为家电服务商打造的 SaaS 平台，由 Zentora Trading 提供。",
+    "ftr.product": "产品",
+    "ftr.company": "公司",
+    "ftr.rights": "版权所有。",
+    "ftr.top": "回到顶部 ↑"
   };
 
   const enExtra = {
-    "ct.email": "Email",
-    "ct.phone": "Phone",
-    "ct.whatsapp": "WhatsApp",
     "form.err": "Please fill in your name and phone number.",
-    "form.okMail": "Your email app should now be open — just press send.",
-    "form.okWa": "WhatsApp should now be open — just send the message."
+    "form.ok": "Your email app should now be open — just press send."
   };
 
-  /* ---------- Contact rows from CONTACT ---------- */
-  const ICONS = {
-    email: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
-    phone: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',
-    whatsapp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5l1-1.5 2 1"/></svg>'
-  };
-  const infoList = document.getElementById("infoList");
-  const addRow = (kind, key, href, text) => {
-    const li = document.createElement("li");
-    li.innerHTML = `<span class="i-icon">${ICONS[kind]}</span><div><small data-i18n="${key}">${enExtra[key]}</small><a></a></div>`;
-    const a = li.querySelector("a");
-    a.href = href;
-    a.textContent = text;
-    if (kind === "whatsapp") { a.target = "_blank"; a.rel = "noopener"; }
-    infoList.appendChild(li);
-  };
-  const waDigits = CONTACT.WHATSAPP.replace(/\D/g, "");
-  if (CONTACT.PHONE) addRow("phone", "ct.phone", "tel:" + CONTACT.PHONE.replace(/[^\d+]/g, ""), CONTACT.PHONE);
-  if (waDigits) addRow("whatsapp", "ct.whatsapp", "https://wa.me/" + waDigits, "+" + waDigits);
-  if (CONTACT.EMAIL) addRow("email", "ct.email", "mailto:" + CONTACT.EMAIL, CONTACT.EMAIL);
-
-  /* ---------- Language switching ---------- */
+  /* ---------- Language switching (shared with demo.html via "zt-lang") ---------- */
   const i18nEls = document.querySelectorAll("[data-i18n]");
   const en = { ...enExtra };
   i18nEls.forEach((el) => { if (!(el.dataset.i18n in en)) en[el.dataset.i18n] = el.innerHTML; });
@@ -170,17 +229,15 @@
     });
     try { localStorage.setItem("zt-lang", lang); } catch (e) { /* ignore */ }
   }
-
   document.getElementById("langToggle").addEventListener("click", () => applyLang(lang === "zh" ? "en" : "zh"));
   if (lang === "zh") applyLang("zh");
 
-  /* ---------- Header state ---------- */
+  /* ---------- Header ---------- */
   const header = document.querySelector(".site-header");
   const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 20);
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  /* ---------- Mobile menu ---------- */
   const menuBtn = document.getElementById("menuToggle");
   const setMenu = (open) => {
     document.body.classList.toggle("menu-open", open);
@@ -191,7 +248,6 @@
   document.querySelectorAll(".nav a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 
-  /* ---------- Active nav link ---------- */
   const navLinks = [...document.querySelectorAll(".nav a")];
   if ("IntersectionObserver" in window) {
     const navObs = new IntersectionObserver((entries) => {
@@ -203,66 +259,80 @@
     navLinks.forEach((a) => { const s = document.querySelector(a.getAttribute("href")); if (s) navObs.observe(s); });
   }
 
-  /* ---------- Reveal on scroll ---------- */
+  /* ---------- Reveal ---------- */
   const reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const revObs = new IntersectionObserver((entries, obs) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) { entry.target.classList.add("in"); obs.unobserve(entry.target); }
-      });
+      entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("in"); obs.unobserve(entry.target); } });
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
     reveals.forEach((el) => revObs.observe(el));
   } else {
     reveals.forEach((el) => el.classList.add("in"));
   }
 
-  /* ---------- Enquiry form ---------- */
+  /* ---------- Feature tabs (click + arrow keys) ---------- */
+  const tabs = [...document.querySelectorAll(".tab")];
+  const selectTab = (tab, focus) => {
+    tabs.forEach((tb) => {
+      const on = tb === tab;
+      tb.setAttribute("aria-selected", String(on));
+      tb.tabIndex = on ? 0 : -1;
+      document.getElementById(tb.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+  };
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => selectTab(tab));
+    tab.addEventListener("keydown", (e) => {
+      const dir = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (!dir) return;
+      e.preventDefault();
+      selectTab(tabs[(i + dir + tabs.length) % tabs.length], true);
+    });
+  });
+
+  /* ---------- Form ---------- */
   const form = document.getElementById("contactForm");
   const note = document.getElementById("formNote");
 
-  if (!waDigits && !CONTACT.EMAIL) {
-    // Nowhere to send enquiries yet: hide the form, show address + map side by side.
-    form.hidden = true;
-    document.getElementById("contactGrid").classList.add("no-form");
-  }
+  // Plan buttons pre-select the plan in the form
+  document.querySelectorAll("[data-plan]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      form.elements.plan.value = btn.dataset.plan;
+      form.elements.need.value = "Ask about pricing";
+    });
+  });
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const data = new FormData(form);
     const name = (data.get("name") || "").trim();
     const phone = (data.get("phone") || "").trim();
-
     form.querySelectorAll(".field").forEach((f) => f.classList.remove("invalid"));
     if (!name || !phone) {
       if (!name) form.elements.name.closest(".field").classList.add("invalid");
       if (!phone) form.elements.phone.closest(".field").classList.add("invalid");
       note.textContent = t("form.err");
-      note.classList.remove("ok");
+      note.className = "form-note err";
       return;
     }
-
-    const lines = [
+    const subject = `Zentora: ${data.get("need")} — ${data.get("company") || name}`;
+    const body = [
       `Name: ${name}`,
       `Phone: ${phone}`,
-      `Customer type: ${data.get("type")}`,
-      `Product: ${data.get("category")}`,
+      `Company: ${data.get("company") || "-"}`,
+      `Request: ${data.get("need")}`,
+      `Plan of interest: ${data.get("plan")}`,
+      `Business type: ${data.get("type")}`,
+      `Team size: ${data.get("team")}`,
       "",
-      "Details:",
+      "Message:",
       data.get("message") || "-"
-    ];
-
-    if (waDigits) {
-      const text = ["Hi Zentora, I'd like to enquire:", "", ...lines].join("\n");
-      window.open(`https://wa.me/${waDigits}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-      note.textContent = t("form.okWa");
-    } else {
-      const subject = `Enquiry: ${data.get("category")} — ${name}`;
-      window.location.href = `mailto:${CONTACT.EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
-      note.textContent = t("form.okMail");
-    }
-    note.classList.add("ok");
+    ].join("\n");
+    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    note.textContent = t("form.ok");
+    note.className = "form-note ok";
   });
 
-  /* ---------- Footer year ---------- */
   document.getElementById("year").textContent = new Date().getFullYear();
 })();
