@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Demo · Zentora Platform</title>
+  <meta name="description" content="Try the Zentora service provider platform with sample data: orders, inventory, purchasing, customers and service tickets.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+  <div class="app">
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="side">
+      <a class="side-logo" href="index.html" aria-label="Back to Zentora website">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path class="lm-bg" d="M20 2 36 11v18L20 38 4 29V11z"/><path class="lm-z" d="M13 14h14L13 26h14"/></svg>
+        <span>ZENTORA</span>
+      </a>
+      <p class="ws-name"><small data-i18n="ws.label">Workspace</small><span data-i18n="ws.name">Demo Appliance Centre</span></p>
+      <nav class="side-nav" aria-label="Demo sections">
+        <a href="#overview" data-view="overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z"/></svg><span data-i18n="nav.overview">Overview</span></a>
+        <a href="#orders" data-view="orders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-2 8H8L6 3H3"/><circle cx="9" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg><span data-i18n="nav.orders">Orders</span></a>
+        <a href="#inventory" data-view="inventory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12V7l-8-4-8 4v10l8 4 8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg><span data-i18n="nav.inventory">Inventory &amp; Purchasing</span><b class="nav-badge" id="badgeLow" hidden></b></a>
+        <a href="#customers" data-view="customers"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg><span data-i18n="nav.customers">Customers</span></a>
+        <a href="#tickets" data-view="tickets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><span data-i18n="nav.tickets">Service Tickets</span><b class="nav-badge" id="badgeJobs" hidden></b></a>
+      </nav>
+      <div class="side-foot">
+        <button type="button" class="side-btn" id="resetBtn"><span data-i18n="reset">Reset demo data</span></button>
+        <a class="side-btn" href="index.html#contact" data-i18n="cta">Request your own workspace</a>
+      </div>
+    </aside>
+
+    <!-- ============ MAIN ============ -->
+    <div class="main">
+      <header class="topbar">
+        <h1 id="viewTitle"></h1>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input type="search" id="search" autocomplete="off">
+        </label>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="zh">中文</span></button>
+        <a class="back" href="index.html" data-i18n="back">← Website</a>
+      </header>
+      <p class="banner" data-i18n="banner">Demo workspace with sample data. Everything you change is saved only in this browser — use “Reset demo data” to start over.</p>
+      <main class="view" id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <dialog class="modal" id="modal">
+    <form method="dialog" class="modal-card" id="modalForm" novalidate>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+      <p class="modal-err" id="modalErr" role="alert"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn-sec" id="modalCancel"></button>
+        <button type="submit" class="btn-pri" id="modalOk"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/demo.js"></script>
+</body>
+</html>

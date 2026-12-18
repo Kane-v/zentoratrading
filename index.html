@@ -3,12 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zentora Trading | Appliance &amp; General Trading in Melaka</title>
-  <meta name="description" content="Zentora Trading is a Melaka-based trading company supplying home appliances, kitchen and refrigeration products and general goods to households, retailers and businesses in Malaysia.">
+  <title>Zentora | SaaS Platform for Appliance Service Providers · Zentora Trading</title>
+  <meta name="description" content="Zentora is a cloud SaaS platform for appliance dealers, service centres and distributors: orders, inventory, customers, quotations, invoices, service tickets and purchasing in one place. By Zentora Trading, Melaka, Malaysia.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Zentora Trading">
-  <meta property="og:description" content="Appliance and general trading from Melaka, Malaysia.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&q=80">
+  <meta property="og:title" content="Zentora — SaaS Platform for Service Providers">
+  <meta property="og:description" content="Run orders, stock, customers and after-sales service on one cloud platform.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,15 +18,20 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Store",
-    "name": "Zentora Trading",
-    "email": "ai@zentoratrading.com",
-    "description": "Appliance and general trading company in Melaka, Malaysia.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "KS 94, Kuala Sungai Baru",
-      "addressRegion": "Melaka",
-      "addressCountry": "MY"
+    "@type": "SoftwareApplication",
+    "name": "Zentora Platform",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web browser",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Zentora Trading",
+      "email": "ai@zentoratrading.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "KS 94, Kuala Sungai Baru",
+        "addressRegion": "Melaka",
+        "addressCountry": "MY"
+      }
     }
   }
   </script>
@@ -37,24 +41,27 @@
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="logo" aria-label="Zentora Trading home">
+      <a href="#top" class="logo" aria-label="Zentora home">
         <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="lm-bg" d="M20 2 36 11v18L20 38 4 29V11z"/><path class="lm-z" d="M13 14h14L13 26h14"/></svg>
-        <span class="logo-text">ZENTORA<small>TRADING</small></span>
+        <span class="logo-text">ZENTORA<small data-i18n="logo.sub">PLATFORM</small></span>
       </a>
 
       <nav class="nav" id="nav" aria-label="Main">
-        <a href="#about" data-i18n="nav.about">About</a>
-        <a href="#products" data-i18n="nav.products">Products</a>
-        <a href="#services" data-i18n="nav.services">Services</a>
-        <a href="#why" data-i18n="nav.why">Why Us</a>
+        <a href="#platform" data-i18n="nav.platform">Platform</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#solutions" data-i18n="nav.solutions">Who It's For</a>
+        <a href="#plans" data-i18n="nav.plans">Plans</a>
+        <a href="#trading" data-i18n="nav.trading">Trading</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="demo.html" class="nav-extra" data-i18n="nav.demo">Live Demo</a>
       </nav>
 
       <div class="header-actions">
         <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
           <span data-lang="en">EN</span><span data-lang="zh">中文</span>
         </button>
-        <a href="#contact" class="btn btn-small" data-i18n="nav.cta">Contact Us</a>
+        <a href="demo.html" class="btn btn-small btn-ghost hide-sm" data-i18n="nav.demo">Live Demo</a>
+        <a href="#contact" class="btn btn-small" data-i18n="nav.cta">Request Access</a>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
           <span></span><span></span>
         </button>
@@ -65,248 +72,406 @@
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="hero-bg" role="img" aria-label="Warehouse aisle stocked with goods"></div>
-      <div class="hero-overlay"></div>
-      <div class="container hero-content">
-        <p class="tag" data-i18n="hero.tag">Appliance &amp; General Trading · Melaka</p>
-        <h1 data-i18n="hero.title">Reliable trading,<br><span>delivered right.</span></h1>
-        <p class="hero-sub" data-i18n="hero.sub">Zentora Trading supplies home appliances and everyday goods to households, retailers and businesses — sourced carefully and priced fairly.</p>
-        <div class="hero-cta">
-          <a href="#products" class="btn" data-i18n="hero.cta1">Explore Products</a>
-          <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Get in Touch</a>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="tag" data-i18n="hero.tag">SaaS Platform for Service Providers</p>
+          <h1 data-i18n="hero.title">Run your whole service business on <span>one platform.</span></h1>
+          <p class="hero-sub" data-i18n="hero.sub">Zentora gives appliance dealers, service centres and distributors one cloud system for orders, stock, customers, quotations, invoices and after-sales service — with direct supply from Zentora Trading built in.</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn" data-i18n="hero.cta1">Request Access</a>
+            <a href="demo.html" class="btn btn-ghost" data-i18n="hero.cta2">Try the Live Demo →</a>
+          </div>
+          <ul class="hero-points">
+            <li data-i18n="hero.p1">Cloud-based, no installation</li>
+            <li data-i18n="hero.p2">Works on desktop, tablet &amp; phone</li>
+            <li data-i18n="hero.p3">Separate workspace for every provider</li>
+          </ul>
         </div>
-      </div>
 
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span data-i18n="tk.1">Kitchen Appliances</span><span data-i18n="tk.2">Refrigeration</span><span data-i18n="tk.3">Laundry</span><span data-i18n="tk.4">Small Appliances</span><span data-i18n="tk.5">Air Conditioning</span><span data-i18n="tk.6">General Goods</span><span data-i18n="tk.7">Wholesale</span><span data-i18n="tk.8">Import &amp; Sourcing</span>
-          <span data-i18n="tk.1">Kitchen Appliances</span><span data-i18n="tk.2">Refrigeration</span><span data-i18n="tk.3">Laundry</span><span data-i18n="tk.4">Small Appliances</span><span data-i18n="tk.5">Air Conditioning</span><span data-i18n="tk.6">General Goods</span><span data-i18n="tk.7">Wholesale</span><span data-i18n="tk.8">Import &amp; Sourcing</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section about" id="about">
-      <div class="container about-grid">
-        <div class="about-text reveal">
-          <p class="eyebrow" data-i18n="about.eyebrow">About Zentora</p>
-          <h2 data-i18n="about.title">A trading partner you can count on</h2>
-          <p data-i18n="about.p1">Zentora Trading is a Malaysian trading company based in Kuala Sungai Baru, Melaka. We focus on home appliances and related products, supplying both individual customers and businesses.</p>
-          <p data-i18n="about.p2">Our approach is simple: understand what you need, source products that fit, quote clearly and follow through on every order.</p>
-          <div class="about-facts">
-            <div>
-              <span class="fact-label" data-i18n="about.f1l">Based in</span>
-              <strong data-i18n="about.f1v">Melaka, Malaysia</strong>
-            </div>
-            <div>
-              <span class="fact-label" data-i18n="about.f2l">Focus</span>
-              <strong data-i18n="about.f2v">Appliances &amp; general goods</strong>
-            </div>
-            <div>
-              <span class="fact-label" data-i18n="about.f3l">Customers</span>
-              <strong data-i18n="about.f3v">Homes, retailers &amp; businesses</strong>
+        <!-- Illustrative product preview (sample data) -->
+        <div class="app-mock" aria-label="Illustration of the Zentora platform dashboard">
+          <div class="am-top">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="am-url">app.zentora · Dashboard</span>
+          </div>
+          <div class="am-body">
+            <aside class="am-side">
+              <span class="am-logo">Z</span>
+              <span class="am-nav on"></span><span class="am-nav"></span><span class="am-nav"></span><span class="am-nav"></span><span class="am-nav"></span>
+            </aside>
+            <div class="am-main">
+              <div class="am-kpis">
+                <div><small data-i18n="mock.k1">Orders</small><b>128</b><em>+12%</em></div>
+                <div><small data-i18n="mock.k2">Open Tickets</small><b>17</b><em class="warn">5 <span data-i18n="mock.today">today</span></em></div>
+                <div><small data-i18n="mock.k3">Low Stock</small><b>6</b><em class="warn" data-i18n="mock.reorder">Reorder</em></div>
+              </div>
+              <div class="am-chart">
+                <svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true">
+                  <defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#eaa53c" stop-opacity=".45"/><stop offset="1" stop-color="#eaa53c" stop-opacity="0"/></linearGradient></defs>
+                  <path d="M0 70 L40 62 L80 66 L120 48 L160 52 L200 34 L240 38 L300 16 L300 90 L0 90Z" fill="url(#g1)"/>
+                  <path d="M0 70 L40 62 L80 66 L120 48 L160 52 L200 34 L240 38 L300 16" fill="none" stroke="#eaa53c" stroke-width="2.5"/>
+                </svg>
+              </div>
+              <div class="am-rows">
+                <div><span class="am-id">#SO-1042</span><span class="am-bar w60"></span><span class="pill p-new" data-i18n="st.new">New</span></div>
+                <div><span class="am-id">#SV-0318</span><span class="am-bar w45"></span><span class="pill p-sch" data-i18n="st.scheduled">Scheduled</span></div>
+                <div><span class="am-id">#SO-1039</span><span class="am-bar w70"></span><span class="pill p-ok" data-i18n="st.delivered">Delivered</span></div>
+              </div>
             </div>
           </div>
+          <span class="am-note" data-i18n="mock.note">Illustration · sample data</span>
         </div>
-        <div class="about-media reveal">
-          <img class="am-main" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1000&q=80" alt="Warehouse with stacked goods ready for distribution" loading="lazy">
-          <img class="am-sub" src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=600&q=80" alt="Parcel being handed over for delivery" loading="lazy">
+      </div>
+
+      <div class="modules" aria-hidden="true">
+        <div class="modules-track">
+          <span data-i18n="mod.orders">Orders</span><span data-i18n="mod.inventory">Inventory</span><span data-i18n="mod.customers">Customers</span><span data-i18n="mod.quotes">Quotations &amp; Invoices</span><span data-i18n="mod.tickets">Service Tickets</span><span data-i18n="mod.tech">Technician Scheduling</span><span data-i18n="mod.purchasing">Purchasing</span><span data-i18n="mod.reports">Reports</span>
+          <span data-i18n="mod.orders">Orders</span><span data-i18n="mod.inventory">Inventory</span><span data-i18n="mod.customers">Customers</span><span data-i18n="mod.quotes">Quotations &amp; Invoices</span><span data-i18n="mod.tickets">Service Tickets</span><span data-i18n="mod.tech">Technician Scheduling</span><span data-i18n="mod.purchasing">Purchasing</span><span data-i18n="mod.reports">Reports</span>
         </div>
       </div>
     </section>
 
-    <!-- ============ PRODUCTS ============ -->
-    <section class="section products" id="products">
+    <!-- ============ PLATFORM (Sell · Serve · Supply) ============ -->
+    <section class="section platform" id="platform">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow" data-i18n="pf.eyebrow">The Platform</p>
+          <h2 data-i18n="pf.title">One system for how you sell, serve and supply</h2>
+          <p class="lead" data-i18n="pf.lead">Stop juggling spreadsheets, chat groups and paper job sheets. Zentora connects every part of a service provider's day in one place.</p>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar reveal">
+            <span class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-2 8H8L6 3H3"/><circle cx="9" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg></span>
+            <h3 data-i18n="pf.1t">Sell</h3>
+            <p data-i18n="pf.1d">Create quotations, turn them into orders and invoices, and keep every customer's history in one record.</p>
+            <ul><li data-i18n="mod.orders">Orders</li><li data-i18n="mod.quotes">Quotations &amp; Invoices</li><li data-i18n="mod.customers">Customers</li></ul>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+            <h3 data-i18n="pf.2t">Serve</h3>
+            <p data-i18n="pf.2d">Log installation and repair jobs, assign technicians, and track every ticket from booking to completion.</p>
+            <ul><li data-i18n="mod.tickets">Service Tickets</li><li data-i18n="mod.tech">Technician Scheduling</li><li data-i18n="pf.warranty">Warranty records</li></ul>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12V7l-8-4-8 4v10l8 4 8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg></span>
+            <h3 data-i18n="pf.3t">Supply</h3>
+            <p data-i18n="pf.3d">See stock levels across locations, get low-stock alerts, and reorder from Zentora Trading in a few clicks.</p>
+            <ul><li data-i18n="mod.inventory">Inventory</li><li data-i18n="mod.purchasing">Purchasing</li><li data-i18n="pf.alerts">Low-stock alerts</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES (tabs) ============ -->
+    <section class="section features" id="features">
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <p class="eyebrow" data-i18n="prod.eyebrow">What We Trade</p>
-            <h2 data-i18n="prod.title">Product range</h2>
+            <p class="eyebrow" data-i18n="ft2.eyebrow">Features</p>
+            <h2 data-i18n="ft2.title">Everything a service provider needs</h2>
           </div>
-          <p class="lead" data-i18n="prod.lead">A focused range of appliances and goods for homes and businesses. Ask us about specific models or quantities.</p>
+          <p class="lead" data-i18n="ft2.lead">Pick a module to see what it does — or open the live demo and try it yourself.</p>
         </div>
 
-        <div class="product-grid">
-          <article class="product reveal">
-            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&q=80" alt="Kitchen with built-in oven and microwave" loading="lazy">
-            <div class="product-body">
-              <span class="p-num">01</span>
-              <h3 data-i18n="prod.1t">Kitchen Appliances</h3>
-              <p data-i18n="prod.1d">Hobs, hoods, ovens, microwaves and dishwashers.</p>
+        <div class="tabs reveal">
+          <div class="tab-list" role="tablist" aria-label="Platform modules">
+            <button class="tab" role="tab" aria-selected="true" aria-controls="tp-orders" id="t-orders" data-tab="orders"><span class="tab-n">01</span><span data-i18n="mod.orders">Orders</span></button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tp-inventory" id="t-inventory" data-tab="inventory" tabindex="-1"><span class="tab-n">02</span><span data-i18n="mod.inventory">Inventory</span></button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tp-customers" id="t-customers" data-tab="customers" tabindex="-1"><span class="tab-n">03</span><span data-i18n="mod.customers">Customers</span></button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tp-quotes" id="t-quotes" data-tab="quotes" tabindex="-1"><span class="tab-n">04</span><span data-i18n="mod.quotes">Quotations &amp; Invoices</span></button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tp-tickets" id="t-tickets" data-tab="tickets" tabindex="-1"><span class="tab-n">05</span><span data-i18n="mod.tickets">Service Tickets</span></button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tp-tech" id="t-tech" data-tab="tech" tabindex="-1"><span class="tab-n">06</span><span data-i18n="mod.tech">Technician Scheduling</span></button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tp-purchasing" id="t-purchasing" data-tab="purchasing" tabindex="-1"><span class="tab-n">07</span><span data-i18n="mod.purchasing">Purchasing</span></button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tp-reports" id="t-reports" data-tab="reports" tabindex="-1"><span class="tab-n">08</span><span data-i18n="mod.reports">Reports</span></button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel" role="tabpanel" id="tp-orders" aria-labelledby="t-orders">
+              <h3 data-i18n="f.orders.t">Orders from enquiry to delivery</h3>
+              <p data-i18n="f.orders.d">Record sales in seconds, follow each order's status and keep stock in sync automatically.</p>
+              <ul class="checks"><li data-i18n="f.orders.1">Create orders from a quotation or from scratch</li><li data-i18n="f.orders.2">Status flow: New → Processing → Delivered</li><li data-i18n="f.orders.3">Stock deducted automatically when you sell</li></ul>
+              <a class="panel-link" href="demo.html#orders" data-i18n="f.try">Try it in the demo →</a>
             </div>
-          </article>
-          <article class="product reveal">
-            <img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=800&q=80" alt="Glass-door display refrigerators" loading="lazy">
-            <div class="product-body">
-              <span class="p-num">02</span>
-              <h3 data-i18n="prod.2t">Refrigeration</h3>
-              <p data-i18n="prod.2d">Refrigerators, freezers and display chillers for homes and shops.</p>
+            <div class="tab-panel" role="tabpanel" id="tp-inventory" aria-labelledby="t-inventory" hidden>
+              <h3 data-i18n="f.inventory.t">Always know what's in stock</h3>
+              <p data-i18n="f.inventory.d">Track every model, serial and location, with alerts before you run out.</p>
+              <ul class="checks"><li data-i18n="f.inventory.1">Stock by product, brand and location</li><li data-i18n="f.inventory.2">Reorder levels with low-stock alerts</li><li data-i18n="f.inventory.3">Stock-in and stock-out history</li></ul>
+              <a class="panel-link" href="demo.html#inventory" data-i18n="f.try">Try it in the demo →</a>
             </div>
-          </article>
-          <article class="product reveal">
-            <img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=800&q=80" alt="Inside view of a washing machine drum" loading="lazy">
-            <div class="product-body">
-              <span class="p-num">03</span>
-              <h3 data-i18n="prod.3t">Laundry</h3>
-              <p data-i18n="prod.3d">Washing machines, dryers and washer-dryer combos.</p>
+            <div class="tab-panel" role="tabpanel" id="tp-customers" aria-labelledby="t-customers" hidden>
+              <h3 data-i18n="f.customers.t">Every customer, one complete record</h3>
+              <p data-i18n="f.customers.d">Contact details, purchases, installed appliances and service history together.</p>
+              <ul class="checks"><li data-i18n="f.customers.1">Household and business customers</li><li data-i18n="f.customers.2">Full order and service history</li><li data-i18n="f.customers.3">Installed appliances and warranty dates</li></ul>
+              <a class="panel-link" href="demo.html#customers" data-i18n="f.try">Try it in the demo →</a>
             </div>
-          </article>
-          <article class="product reveal">
-            <img src="https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=800&q=80" alt="Countertop toaster oven" loading="lazy">
-            <div class="product-body">
-              <span class="p-num">04</span>
-              <h3 data-i18n="prod.4t">Small Appliances</h3>
-              <p data-i18n="prod.4d">Toaster ovens, rice cookers, air fryers, kettles, fans and more.</p>
+            <div class="tab-panel" role="tabpanel" id="tp-quotes" aria-labelledby="t-quotes" hidden>
+              <h3 data-i18n="f.quotes.t">Professional quotations and invoices</h3>
+              <p data-i18n="f.quotes.d">Send branded documents in minutes and convert accepted quotes straight into orders.</p>
+              <ul class="checks"><li data-i18n="f.quotes.1">Quotation → order → invoice in one flow</li><li data-i18n="f.quotes.2">Your company logo and details on every document</li><li data-i18n="f.quotes.3">Track paid and outstanding invoices</li></ul>
+              <a class="panel-link" href="#contact" data-i18n="f.ask">Ask us for a walkthrough →</a>
             </div>
-          </article>
-          <article class="product reveal">
-            <div class="product-icon">
-              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="52" height="20" rx="4"/><path d="M12 28h40M20 42c0 4-3 4-3 8M32 42c0 4-3 4-3 8M44 42c0 4-3 4-3 8"/></svg>
+            <div class="tab-panel" role="tabpanel" id="tp-tickets" aria-labelledby="t-tickets" hidden>
+              <h3 data-i18n="f.tickets.t">After-sales service, under control</h3>
+              <p data-i18n="f.tickets.d">Installation, repair and maintenance jobs move across a clear board so nothing is forgotten.</p>
+              <ul class="checks"><li data-i18n="f.tickets.1">Open → Scheduled → In Progress → Completed</li><li data-i18n="f.tickets.2">Linked to the customer and the appliance</li><li data-i18n="f.tickets.3">Notes and job details kept for every visit</li></ul>
+              <a class="panel-link" href="demo.html#tickets" data-i18n="f.try">Try it in the demo →</a>
             </div>
-            <div class="product-body">
-              <span class="p-num">05</span>
-              <h3 data-i18n="prod.5t">Air Conditioning</h3>
-              <p data-i18n="prod.5d">Air conditioners, air purifiers and cooling products.</p>
+            <div class="tab-panel" role="tabpanel" id="tp-tech" aria-labelledby="t-tech" hidden>
+              <h3 data-i18n="f.tech.t">The right technician, at the right time</h3>
+              <p data-i18n="f.tech.d">Assign jobs, see each technician's schedule and avoid double bookings.</p>
+              <ul class="checks"><li data-i18n="f.tech.1">Assign tickets to technicians</li><li data-i18n="f.tech.2">Daily schedule for every team member</li><li data-i18n="f.tech.3">Workload at a glance</li></ul>
+              <a class="panel-link" href="demo.html#tickets" data-i18n="f.try">Try it in the demo →</a>
             </div>
-          </article>
-          <article class="product reveal">
-            <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?w=800&q=80" alt="Stacked cartons of goods" loading="lazy">
-            <div class="product-body">
-              <span class="p-num">06</span>
-              <h3 data-i18n="prod.6t">General Goods</h3>
-              <p data-i18n="prod.6d">Household items and other trading products on request.</p>
+            <div class="tab-panel" role="tabpanel" id="tp-purchasing" aria-labelledby="t-purchasing" hidden>
+              <h3 data-i18n="f.purchasing.t">Restock directly from Zentora Trading</h3>
+              <p data-i18n="f.purchasing.d">Because Zentora is also a supplier, you can reorder stock from inside the platform.</p>
+              <ul class="checks"><li data-i18n="f.purchasing.1">Purchase orders to Zentora Trading or other suppliers</li><li data-i18n="f.purchasing.2">One click from a low-stock alert to a purchase order</li><li data-i18n="f.purchasing.3">Stock updated when goods are received</li></ul>
+              <a class="panel-link" href="demo.html#inventory" data-i18n="f.try">Try it in the demo →</a>
             </div>
-          </article>
+            <div class="tab-panel" role="tabpanel" id="tp-reports" aria-labelledby="t-reports" hidden>
+              <h3 data-i18n="f.reports.t">Know how your business is doing</h3>
+              <p data-i18n="f.reports.d">Live dashboards for sales, stock and service performance.</p>
+              <ul class="checks"><li data-i18n="f.reports.1">Sales by month, product and customer</li><li data-i18n="f.reports.2">Open and completed service jobs</li><li data-i18n="f.reports.3">Stock value and slow-moving items</li></ul>
+              <a class="panel-link" href="demo.html#overview" data-i18n="f.try">Try it in the demo →</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ SERVICES ============ -->
-    <section class="section services" id="services">
-      <div class="container services-grid">
-        <div class="services-media reveal">
-          <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1000&q=80" alt="Container port with cranes and cargo ship" loading="lazy">
-        </div>
-        <div class="services-text">
-          <div class="reveal">
-            <p class="eyebrow" data-i18n="svc.eyebrow">Our Services</p>
-            <h2 data-i18n="svc.title">How we can work with you</h2>
-          </div>
-          <ol class="svc-list">
-            <li class="reveal">
-              <h3 data-i18n="svc.1t">Wholesale Distribution</h3>
-              <p data-i18n="svc.1d">Trade pricing and regular supply for retailers, dealers and resellers.</p>
-            </li>
-            <li class="reveal">
-              <h3 data-i18n="svc.2t">Retail Supply</h3>
-              <p data-i18n="svc.2d">Single items or full appliance sets for homeowners and tenants.</p>
-            </li>
-            <li class="reveal">
-              <h3 data-i18n="svc.3t">Import &amp; Sourcing</h3>
-              <p data-i18n="svc.3d">Need a particular product or specification? We help source it for you.</p>
-            </li>
-            <li class="reveal">
-              <h3 data-i18n="svc.4t">Bulk &amp; Corporate Orders</h3>
-              <p data-i18n="svc.4d">Coordinated supply for offices, hotels, developers and other projects.</p>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ WHY ============ -->
-    <section class="section why" id="why">
+    <!-- ============ SOLUTIONS ============ -->
+    <section class="section solutions" id="solutions">
       <div class="container">
         <div class="section-head center reveal">
-          <p class="eyebrow" data-i18n="why.eyebrow">Why Zentora</p>
-          <h2 data-i18n="why.title">Straightforward trading, done properly</h2>
+          <p class="eyebrow" data-i18n="so.eyebrow">Who It's For</p>
+          <h2 data-i18n="so.title">Built for appliance service providers</h2>
         </div>
-        <div class="why-grid">
-          <div class="why-item reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
-            <h3 data-i18n="why.1t">Careful Sourcing</h3>
-            <p data-i18n="why.1d">We select products and suppliers with quality and reliability in mind.</p>
-          </div>
-          <div class="why-item reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12V7l-8-4-8 4v10l8 4 3-1.5"/><path d="M4 7l8 4 8-4M12 11v10M17 16h5M19.5 13.5v5"/></svg>
-            <h3 data-i18n="why.2t">Fair Pricing</h3>
-            <p data-i18n="why.2d">Competitive prices for single items and better rates for volume orders.</p>
-          </div>
-          <div class="why-item reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>
-            <h3 data-i18n="why.3t">Clear Quotations</h3>
-            <p data-i18n="why.3d">Itemised quotes with no hidden costs, so you know exactly what you pay.</p>
-          </div>
-          <div class="why-item reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <h3 data-i18n="why.4t">Responsive Service</h3>
-            <p data-i18n="why.4d">Quick replies and follow-up from enquiry through to delivery.</p>
-          </div>
+        <div class="sol-grid">
+          <article class="sol reveal">
+            <span class="sol-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></svg></span>
+            <h3 data-i18n="so.1t">Dealers &amp; Retailers</h3>
+            <p data-i18n="so.1d">Showroom and shop sales, stock control and customer follow-up.</p>
+          </article>
+          <article class="sol reveal">
+            <span class="sol-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+            <h3 data-i18n="so.2t">Installation &amp; Repair Centres</h3>
+            <p data-i18n="so.2d">Job tickets, technician scheduling and service history for every appliance.</p>
+          </article>
+          <article class="sol reveal">
+            <span class="sol-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
+            <h3 data-i18n="so.3t">Distributors &amp; Wholesalers</h3>
+            <p data-i18n="so.3d">Bulk orders, multi-location stock and dealer accounts.</p>
+          </article>
+          <article class="sol reveal">
+            <span class="sol-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12M9 21v-7h6v7M4 21h16"/></svg></span>
+            <h3 data-i18n="so.4t">Project Suppliers &amp; Contractors</h3>
+            <p data-i18n="so.4d">Project quotations, scheduled deliveries and installation tracking.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section how">
+      <div class="container how-grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="how.eyebrow">Getting Started</p>
+          <h2 data-i18n="how.title">Up and running in four steps</h2>
+          <p class="lead" data-i18n="how.lead">We set up your workspace with you, so your team can start using Zentora without disruption.</p>
+          <a href="#contact" class="btn" data-i18n="hero.cta1">Request Access</a>
+        </div>
+        <ol class="how-steps">
+          <li class="reveal"><span>1</span><div><h3 data-i18n="how.1t">Request access</h3><p data-i18n="how.1d">Tell us about your business, team size and locations.</p></div></li>
+          <li class="reveal"><span>2</span><div><h3 data-i18n="how.2t">Workspace setup</h3><p data-i18n="how.2d">We create your private workspace and user accounts.</p></div></li>
+          <li class="reveal"><span>3</span><div><h3 data-i18n="how.3t">Import your data</h3><p data-i18n="how.3d">Bring in your products, stock and customer list with our help.</p></div></li>
+          <li class="reveal"><span>4</span><div><h3 data-i18n="how.4t">Go live</h3><p data-i18n="how.4d">Your team starts working on Zentora, with support when you need it.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PLANS ============ -->
+    <!-- Pricing is not published: each plan asks the provider to contact Zentora. Edit plan contents to match the real offer. -->
+    <section class="section plans" id="plans">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow" data-i18n="pl.eyebrow">Plans</p>
+          <h2 data-i18n="pl.title">A plan for every stage of growth</h2>
+          <p class="lead" data-i18n="pl.lead">Every plan includes setup support. Contact us for pricing that fits your team.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan reveal">
+            <h3 data-i18n="pl.1t">Starter</h3>
+            <p class="plan-for" data-i18n="pl.1f">For small shops and new service providers</p>
+            <p class="plan-price" data-i18n="pl.price">Contact us for pricing</p>
+            <ul class="checks">
+              <li data-i18n="mod.orders">Orders</li>
+              <li data-i18n="mod.inventory">Inventory</li>
+              <li data-i18n="mod.customers">Customers</li>
+              <li data-i18n="mod.quotes">Quotations &amp; Invoices</li>
+              <li data-i18n="pl.oneloc">Single location</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-plan="Starter" data-i18n="pl.cta">Enquire</a>
+          </article>
+          <article class="plan featured reveal">
+            <span class="plan-badge" data-i18n="pl.rec">Recommended</span>
+            <h3 data-i18n="pl.2t">Business</h3>
+            <p class="plan-for" data-i18n="pl.2f">For growing dealers and service centres</p>
+            <p class="plan-price" data-i18n="pl.price">Contact us for pricing</p>
+            <ul class="checks">
+              <li data-i18n="pl.allstarter">Everything in Starter</li>
+              <li data-i18n="mod.tickets">Service Tickets</li>
+              <li data-i18n="mod.tech">Technician Scheduling</li>
+              <li data-i18n="mod.purchasing">Purchasing</li>
+              <li data-i18n="mod.reports">Reports</li>
+            </ul>
+            <a href="#contact" class="btn btn-block" data-plan="Business" data-i18n="pl.cta">Enquire</a>
+          </article>
+          <article class="plan reveal">
+            <h3 data-i18n="pl.3t">Enterprise</h3>
+            <p class="plan-for" data-i18n="pl.3f">For distributors and multi-branch groups</p>
+            <p class="plan-price" data-i18n="pl.price">Contact us for pricing</p>
+            <ul class="checks">
+              <li data-i18n="pl.allbusiness">Everything in Business</li>
+              <li data-i18n="pl.multiloc">Multiple branches &amp; warehouses</li>
+              <li data-i18n="pl.roles">Advanced user roles</li>
+              <li data-i18n="pl.custom">Custom setup &amp; onboarding</li>
+              <li data-i18n="pl.priority">Priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-plan="Enterprise" data-i18n="pl.cta">Enquire</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRADING ============ -->
+    <section class="section trading" id="trading">
+      <div class="container trading-grid">
+        <div class="trading-media reveal">
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=1100&q=80" alt="Warehouse aisle stocked with goods" loading="lazy">
+        </div>
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="tr.eyebrow">Backed by Zentora Trading</p>
+          <h2 data-i18n="tr.title">Software and supply from one partner</h2>
+          <p class="lead" data-i18n="tr.lead">Zentora Trading is an appliance and general trading company based in Kuala Sungai Baru, Melaka. Platform users can source stock from us directly — or simply buy from us as a trading partner.</p>
+          <ul class="chips">
+            <li data-i18n="tr.c1">Kitchen Appliances</li>
+            <li data-i18n="tr.c2">Refrigeration</li>
+            <li data-i18n="tr.c3">Laundry</li>
+            <li data-i18n="tr.c4">Small Appliances</li>
+            <li data-i18n="tr.c5">Air Conditioning</li>
+            <li data-i18n="tr.c6">General Goods</li>
+          </ul>
+          <a href="#contact" class="text-link" data-i18n="tr.cta">Make a trading enquiry →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq">
+      <div class="container faq-grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="fq.eyebrow">FAQ</p>
+          <h2 data-i18n="fq.title">Common questions</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details>
+            <summary data-i18n="fq.1q">Do I need to install anything?</summary>
+            <p data-i18n="fq.1a">No. Zentora runs in the web browser on computers, tablets and phones. Your team simply signs in.</p>
+          </details>
+          <details>
+            <summary data-i18n="fq.2q">Is my data kept separate from other providers?</summary>
+            <p data-i18n="fq.2a">Yes. Every service provider gets a private workspace, and users only see the workspace they belong to.</p>
+          </details>
+          <details>
+            <summary data-i18n="fq.3q">Can each staff member have their own login?</summary>
+            <p data-i18n="fq.3a">Yes. You can add users for sales, technicians and managers, each with the access they need.</p>
+          </details>
+          <details>
+            <summary data-i18n="fq.4q">Can you help us move our existing data?</summary>
+            <p data-i18n="fq.4a">Yes. During setup we help you import your products, stock and customer list.</p>
+          </details>
+          <details>
+            <summary data-i18n="fq.5q">Can I try it before signing up?</summary>
+            <p data-i18n="fq.5a">Open the live demo on this website to explore with sample data, then request access for your own workspace.</p>
+          </details>
         </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact">
-      <div class="container contact-grid" id="contactGrid">
+      <div class="container contact-grid">
         <div class="contact-info reveal">
           <p class="eyebrow" data-i18n="ct.eyebrow">Contact</p>
-          <h2 data-i18n="ct.title">Talk to Zentora</h2>
-          <p class="lead" data-i18n="ct.lead">Visit us in Melaka or get in touch about products, pricing or bulk orders.</p>
-
-          <ul class="info-list" id="infoList">
+          <h2 data-i18n="ct.title">Request access or book a walkthrough</h2>
+          <p class="lead" data-i18n="ct.lead">Tell us about your business and we will reply with next steps for your workspace.</p>
+          <ul class="info-list">
+            <li>
+              <span class="i-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <div><small data-i18n="ct.email">Email</small><a href="mailto:ai@zentoratrading.com">ai@zentoratrading.com</a></div>
+            </li>
             <li>
               <span class="i-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
               <div><small data-i18n="ct.address">Address</small>KS 94, Kuala Sungai Baru,<br>Melaka, Malaysia</div>
             </li>
-            <!-- Email / phone / WhatsApp rows are added automatically from CONTACT in js/main.js -->
           </ul>
-        </div>
-
-        <div class="map reveal">
-          <iframe title="Zentora Trading location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps?q=KS%2094%2C%20Kuala%20Sungai%20Baru%2C%20Melaka&output=embed"></iframe>
+          <div class="map">
+            <iframe title="Zentora Trading location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=KS%2094%2C%20Kuala%20Sungai%20Baru%2C%20Melaka&output=embed"></iframe>
+          </div>
         </div>
 
         <form class="contact-form reveal" id="contactForm" novalidate>
-          <h3 data-i18n="form.title">Send an enquiry</h3>
+          <h3 data-i18n="form.title">Tell us about your business</h3>
+          <div class="field-row">
+            <label class="field"><span data-i18n="form.name">Name</span><input type="text" name="name" required autocomplete="name"></label>
+            <label class="field"><span data-i18n="form.phone">Phone</span><input type="tel" name="phone" required autocomplete="tel"></label>
+          </div>
+          <label class="field"><span data-i18n="form.company">Company name</span><input type="text" name="company" autocomplete="organization"></label>
           <div class="field-row">
             <label class="field">
-              <span data-i18n="form.name">Name</span>
-              <input type="text" name="name" required autocomplete="name">
+              <span data-i18n="form.need">I'd like to</span>
+              <select name="need">
+                <option value="Request platform access" data-i18n="form.n1">Request platform access</option>
+                <option value="Book a demo walkthrough" data-i18n="form.n2">Book a demo walkthrough</option>
+                <option value="Ask about pricing" data-i18n="form.n3">Ask about pricing</option>
+                <option value="Trading / product enquiry" data-i18n="form.n4">Trading / product enquiry</option>
+              </select>
             </label>
             <label class="field">
-              <span data-i18n="form.phone">Phone</span>
-              <input type="tel" name="phone" required autocomplete="tel">
+              <span data-i18n="form.plan">Plan of interest</span>
+              <select name="plan">
+                <option value="Not sure yet" data-i18n="form.p0">Not sure yet</option>
+                <option value="Starter" data-i18n="pl.1t">Starter</option>
+                <option value="Business" data-i18n="pl.2t">Business</option>
+                <option value="Enterprise" data-i18n="pl.3t">Enterprise</option>
+              </select>
             </label>
           </div>
           <div class="field-row">
             <label class="field">
-              <span data-i18n="form.type">I am a</span>
+              <span data-i18n="form.type">Business type</span>
               <select name="type">
-                <option value="Individual / Homeowner" data-i18n="form.t1">Individual / Homeowner</option>
-                <option value="Retailer / Dealer" data-i18n="form.t2">Retailer / Dealer</option>
-                <option value="Business / Project" data-i18n="form.t3">Business / Project</option>
+                <option value="Dealer / Retailer" data-i18n="so.1t">Dealers &amp; Retailers</option>
+                <option value="Installation / Repair centre" data-i18n="so.2t">Installation &amp; Repair Centres</option>
+                <option value="Distributor / Wholesaler" data-i18n="so.3t">Distributors &amp; Wholesalers</option>
+                <option value="Project supplier / Contractor" data-i18n="so.4t">Project Suppliers &amp; Contractors</option>
+                <option value="Other" data-i18n="form.other">Other</option>
               </select>
             </label>
             <label class="field">
-              <span data-i18n="form.cat">Product</span>
-              <select name="category">
-                <option value="Kitchen Appliances" data-i18n="prod.1t">Kitchen Appliances</option>
-                <option value="Refrigeration" data-i18n="prod.2t">Refrigeration</option>
-                <option value="Laundry" data-i18n="prod.3t">Laundry</option>
-                <option value="Small Appliances" data-i18n="prod.4t">Small Appliances</option>
-                <option value="Air Conditioning" data-i18n="prod.5t">Air Conditioning</option>
-                <option value="General Goods / Other" data-i18n="form.c6">General Goods / Other</option>
+              <span data-i18n="form.team">Team size</span>
+              <select name="team">
+                <option value="1–5">1–5</option>
+                <option value="6–20">6–20</option>
+                <option value="21–50">21–50</option>
+                <option value="50+">50+</option>
               </select>
             </label>
           </div>
-          <label class="field">
-            <span data-i18n="form.msg">Details (models, quantities, timeline)</span>
-            <textarea name="message" rows="4"></textarea>
-          </label>
-          <button type="submit" class="btn btn-block" data-i18n="form.submit">Send Enquiry</button>
-          <p class="form-note" id="formNote"></p>
+          <label class="field"><span data-i18n="form.msg">Anything else we should know?</span><textarea name="message" rows="4"></textarea></label>
+          <button type="submit" class="btn btn-block" data-i18n="form.submit">Send Request</button>
+          <p class="form-note" id="formNote" data-i18n="form.note">This opens your email app with the details filled in.</p>
         </form>
       </div>
     </section>
@@ -318,26 +483,28 @@
       <div>
         <a href="#top" class="logo logo-light">
           <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="lm-bg" d="M20 2 36 11v18L20 38 4 29V11z"/><path class="lm-z" d="M13 14h14L13 26h14"/></svg>
-          <span class="logo-text">ZENTORA<small>TRADING</small></span>
+          <span class="logo-text">ZENTORA<small data-i18n="logo.sub">PLATFORM</small></span>
         </a>
-        <p class="footer-tag" data-i18n="ft.tag">Appliance and general trading from Melaka, Malaysia.</p>
+        <p class="footer-tag" data-i18n="ftr.tag">The SaaS platform for appliance service providers, by Zentora Trading.</p>
       </div>
       <div>
-        <h4 data-i18n="ft.explore">Explore</h4>
-        <a href="#about" data-i18n="nav.about">About</a>
-        <a href="#products" data-i18n="nav.products">Products</a>
-        <a href="#services" data-i18n="nav.services">Services</a>
-        <a href="#why" data-i18n="nav.why">Why Us</a>
+        <h4 data-i18n="ftr.product">Product</h4>
+        <a href="#platform" data-i18n="nav.platform">Platform</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#plans" data-i18n="nav.plans">Plans</a>
+        <a href="demo.html" data-i18n="nav.demo">Live Demo</a>
       </div>
       <div>
-        <h4 data-i18n="ft.visit">Visit Us</h4>
-        <p>KS 94, Kuala Sungai Baru, Melaka, Malaysia</p>
+        <h4 data-i18n="ftr.company">Company</h4>
+        <a href="#trading" data-i18n="nav.trading">Trading</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
         <a href="mailto:ai@zentoratrading.com">ai@zentoratrading.com</a>
+        <p>KS 94, Kuala Sungai Baru, Melaka, Malaysia</p>
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Zentora Trading (202603240127 (003887697-K)). <span data-i18n="ft.rights">All rights reserved.</span></p>
-      <a href="#top" class="to-top" data-i18n="ft.top">Back to top ↑</a>
+      <p>© <span id="year">2026</span> Zentora Trading (202603240127 (003887697-K)). <span data-i18n="ftr.rights">All rights reserved.</span></p>
+      <a href="#top" class="to-top" data-i18n="ftr.top">Back to top ↑</a>
     </div>
   </footer>
 
